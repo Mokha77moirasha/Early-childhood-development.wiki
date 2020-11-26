@@ -1,0 +1,5 @@
+It is well recognized that targeted investments in [ecd](https://www.ecdhub.com/) offer opportunities to address inequalities, break the cycle of poverty and improve outcomes in later life. Such investments also produce wider societal benefits, creating healthier, more prosperous and more resilient societies for generations to come.  
+
+Over 100+ best handpicked teachers along with 70+ cartoon animation artist making everyday innovative early childhood content week-wise, age wise and 20+ subject wise. Yes, we are not limited to STEM but one step ahead with rich content for kids age up to 8 years and now additionally for parents and teachers all inclusive. Platform includes everything from learning videos, lessons, quizzes, mini games along with certification and badges. 
+
+Contact us today! For More Information Visit Our Website: https://www.ecdhub.com/ 
